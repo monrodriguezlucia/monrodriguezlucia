@@ -51,14 +51,14 @@ Construyendo bases sólidas en ingeniería de datos y aprendiendo a aplicar *mac
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=monrodriguezlucia&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=monrodriguezlucia&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" height="165" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO&theme=tokyonight&hide_border=true" alt="Racha en GitHub" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=monrodriguezlucia&theme=tokyonight&hide_border=true" alt="Racha en GitHub" />
 
 </div>
 
