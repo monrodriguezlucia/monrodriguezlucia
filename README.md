@@ -1,14 +1,13 @@
 <div align="center">
 
-# Hola, soy [Tu Nombre] 👋
+# Hola, soy Lucía 👋
 
 ### Data Engineer en 2.º año · Explorando el camino hacia Data Science
 
-Transformando datos crudos en pipelines fiables y aprendiendo a extraer historias y modelos de ellos.
+Construyendo bases sólidas en ingeniería de datos y aprendiendo a aplicar *machine learning* para resolver problemas reales.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU_USUARIO/)
-[![Portfolio / Web](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://TU_PORTFOLIO.com)
-[![Correo](https://img.shields.io/badge/Email-D93025?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu.correo@ejemplo.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luc%C3%ADa-rodr%C3%ADguez-mon-43390b405/)
+[![Correo](https://img.shields.io/badge/Email-D93025?style=for-the-badge&logo=gmail&logoColor=white)](mailto:monrodriguezlucia@gmail.com)
 
 </div>
 
@@ -16,10 +15,10 @@ Transformando datos crudos en pipelines fiables y aprendiendo a extraer historia
 
 ## 🚀 Sobre mí
 
-* 🎓 **2.º curso de Ingeniería de Datos** — construyendo bases sólidas en estructuras de datos, modelado, SQL y arquitectura de datos.
-* 🔬 **Enfocada en Data Science** — aplicando estadística, análisis exploratorio (EDA) y *machine learning* sobre datos bien estructurados.
-* 🛠️ **Mentalidad de ingeniería** — creo que un buen modelo empieza por datos limpios, trazables y reproducibles.
-* 🌱 **Actualmente aprendiendo:** [p. ej. *Apache Spark / dbt / scikit-learn / visualización con seaborn y Plotly*].
+* 🎓 **2.º curso de Ingeniería de Datos** — asentando fundamentos en modelado, SQL, tratamiento de datos y arquitectura.
+* 🔬 **Aprendiendo Data Science** — explorando análisis de datos, estadística y *machine learning* aplicados a casos prácticos.
+* 🛠️ **Enfoque práctico** — me gusta unir la estructura y limpieza del dato con soluciones útiles y claras.
+* 🌱 **Actualmente aprendiendo:** *machine learning* aplicado, preprocesado de datos y visualización.
 
 ---
 
@@ -27,28 +26,24 @@ Transformando datos crudos en pipelines fiables y aprendiendo a extraer historia
 
 | Área | Tecnologías con las que trabajo y practico |
 | :--- | :--- |
-| **Lenguajes** | `Python` `SQL` `R` *(añade o quita según tu caso)* |
-| **Datos & ETL** | `Pandas` `NumPy` `dbt` `Airflow` `PostgreSQL` |
-| **Data Science & ML** | `Scikit-learn` `SciPy` `Matplotlib` `Seaborn` `Jupyter` |
-| **Entorno & Control** | `Git` `GitHub` `Docker` `Linux` `VS Code` |
+| **Lenguajes** | `Python` `SQL` |
+| **Datos & Análisis** | `Pandas` `NumPy` `PostgreSQL` |
+| **Data Science & ML** | `Scikit-learn` `Matplotlib` `Seaborn` `Jupyter` |
+| **Entorno & Control** | `Git` `GitHub` `VS Code` |
 
 ---
 
 ## 🧪 Proyectos destacados
 
-> *Pequeñas piezas prácticas donde combino ingeniería de datos y análisis.*
+> *Proyectos donde combino desarrollo, datos y aprendizaje continuo.*
 
-* **[Nombre del Proyecto 1 — p. ej. Pipeline ETL + Análisis de Movilidad]**  
-  Extracción, limpieza y carga automatizada de datos públicos hacia una base relacional, seguida de un análisis exploratorio con visualizaciones clave.  
-  `Python` · `SQL` · `Pandas` — [Ver repositorio](https://github.com/TU_USUARIO/proyecto-1)
+* **Creador de Currículums**  
+  Herramienta orientada a estructurar y generar currículums de forma clara, ordenada y adaptable a distintos perfiles o puestos.  
+  `Python` · `Estructuración de datos`
 
-* **[Nombre del Proyecto 2 — p. ej. Predicción de Demanda / Clasificación Básica]**  
-  Preprocesado de variables, ingeniería de características y comparación de modelos base de *machine learning* con validación cruzada.  
-  `Scikit-learn` · `Jupyter` · `Seaborn` — [Ver repositorio](https://github.com/TU_USUARIO/proyecto-2)
-
-* **[Nombre del Proyecto 3 — p. ej. Limpieza y Modelado de Dataset Real]**  
-  Resolución de valores nulos, detección de anomalías y diseño de tablas listas para analítica (`star schema` o vistas analíticas).  
-  `SQL` · `Python` — [Ver repositorio](https://github.com/TU_USUARIO/proyecto-3)
+* **Machine Learning con Empresas de Suministros**  
+  Proyecto enfocado en el análisis y modelado predictivo aplicado al sector de suministros, trabajando limpieza de datos, variables relevantes y entrenamiento de modelos.  
+  `Python` · `SQL` · `Scikit-learn` · `Pandas`
 
 ---
 
@@ -71,6 +66,6 @@ Transformando datos crudos en pipelines fiables y aprendiendo a extraer historia
 
 ## 💡 Cómo me gusta trabajar
 
-Me interesa especialmente el punto donde se encuentran la **calidad del dato** y la **toma de decisiones**: documentar lo que hago, validar supuestos antes de modelar y escribir código legible que otro compañero (o mi *yo* del futuro) pueda entender sin sufrimiento.
+Valoro mucho el orden, la claridad en el código y entender bien el contexto de los datos antes de sacar conclusiones o entrenar un modelo.
 
-📫 ¿Hablamos de datos, proyectos de clase o ideas para colaborar? ¡Escríbeme por LinkedIn o abre un *issue* en cualquiera de mis repos!
+📫 ¿Te interesa charlar sobre datos, proyectos o colaboraciones? Puedes escribirme a **monrodriguezlucia@gmail.com** o conectar conmigo en **LinkedIn**.
